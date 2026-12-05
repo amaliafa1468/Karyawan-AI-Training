@@ -1,0 +1,13 @@
+{
+  "name": "karyawan-ai-training",
+  "version": "1.0.0",
+  "description": "Simple Express server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
